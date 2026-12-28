@@ -62,6 +62,3 @@ Data is saved after add/update/remove/issue/return operations and when selecting
 - Book quantity is treated as the total number of copies; active issues are counted when checking availability.
 - Book search by title and author is partial and case-insensitive.
 
-## Notes
-
-This is an educational single-user console application. Binary data files are intended for use with the same compiled program/structure definitions. Keep backups of `books.dat` and `issues.dat` if the records are important.
